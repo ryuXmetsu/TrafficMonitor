@@ -145,3 +145,8 @@ The domain `www.trafficmonitor.cn` has **no relation** to the author. TrafficMon
 * [GitHub page (github.com/zhongyang219/TrafficMonitor)](https://github.com/zhongyang219/TrafficMonitor)
 * [Gitee page (gitee.com/zhongyang219/TrafficMonitor)](https://gitee.com/zhongyang219/TrafficMonitor)
 * [Author's Baidu Netdisk shared link](https://pan.baidu.com/s/15PMt7s-ASpyDwtS__4cUhg) Extraction code: `ou0m`
+
+
+## Redesigned English skins
+
+TrafficMonitor 1.87.5 includes 23 new skin variants. Select one in the skin settings. See the [skin catalog](https://github.com/ryuXmetsu/TrafficMonitorSkin) for previews and original credits.

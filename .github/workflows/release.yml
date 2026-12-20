@@ -18,6 +18,10 @@ jobs:
       - name: Add MSBuild to PATH
         uses: microsoft/setup-msbuild@v2
 
+      - name: Validate bundled skins
+        shell: pwsh
+        run: ./scripts/validate-bundled-skins.ps1
+
       - name: Build packages and installer
         shell: pwsh
         run: |
@@ -40,6 +44,7 @@ jobs:
             Copy-Item -Path (Join-Path $buildDir '*') -Destination $stage -Recurse -Force
             Copy-Item -Path 'TrafficMonitor\language' -Destination (Join-Path $stage 'language') -Recurse -Force
             Copy-Item -Path 'TrafficMonitor\skins' -Destination (Join-Path $stage 'skins') -Recurse -Force
+            ./scripts/validate-bundled-skins.ps1 -SkinDirectory (Join-Path $stage 'skins')
             Copy-Item -Path 'LICENSE' -Destination $stage -Force
             Compress-Archive -Path (Join-Path $stage '*') -DestinationPath (Join-Path $dist ("TrafficMonitor_V" + $version + "_" + $architecture.Asset + "_Lite.zip")) -Force
           }
@@ -54,7 +59,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           name: TrafficMonitor ${{ github.ref_name }}
-          body_path: .github/RELEASE_NOTES_1.87.4.md
+          body_path: .github/RELEASE_NOTES.md
           files: |
             dist/TrafficMonitor-Setup-*-x64.exe
             dist/TrafficMonitor_V*_Lite.zip
