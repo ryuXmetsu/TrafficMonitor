@@ -26,12 +26,16 @@ void CSkinManager::Init()
         std::vector<std::wstring> skin_data_app_names = ini.GetAllAppName(SKIN_SETTINGS_PREFIX);
         for (const std::wstring& skin_name : skin_data_app_names)
         {
+            const std::wstring resolved_name = MigrateBundledSkinName(skin_name);
+            if (resolved_name != skin_name &&
+                std::find(skin_data_app_names.begin(), skin_data_app_names.end(), resolved_name) != skin_data_app_names.end())
+                continue;
             std::wstring app_name = SKIN_SETTINGS_PREFIX + skin_name;
             //判断皮肤是否存在
-            if (std::find(m_skins.begin(), m_skins.end(), skin_name) != m_skins.end())
+            if (std::find(m_skins.begin(), m_skins.end(), resolved_name) != m_skins.end())
             {
                 CSkinFile skin_file;
-                if (!skin_file.Load(skin_name))
+                if (!skin_file.Load(resolved_name))
                     continue;
                 //获取皮肤所有显示项目
                 std::set<CommonDisplayItem> skin_all_items;
@@ -50,7 +54,7 @@ void CSkinManager::Init()
                 ini.LoadDisplayStr(app_name.c_str(), data.disp_str, true);
                 ini.LoadPluginDisplayStr(app_name.c_str(), data.disp_str, true);
 
-                m_skin_setting_data_map[skin_name] = data;
+                m_skin_setting_data_map[resolved_name] = data;
             }
         }
         m_init = true;
@@ -199,4 +203,57 @@ void CSkinManager::SkinNameNormalize(std::wstring& skin_name)
         skin_name = skin_name.substr(1);
     }
 
+}
+
+std::wstring CSkinManager::MigrateBundledSkinName(const std::wstring& skin_name)
+{
+    static const std::map<std::wstring, std::wstring> renamed = {
+        { L"0默认皮肤", L"zhongyang_01" },
+        { L"皮肤01", L"zhongyang_02" },
+        { L"皮肤02", L"zhongyang_03" },
+        { L"皮肤03", L"zhongyang_04" },
+        { L"皮肤04", L"zhongyang_05" },
+        { L"皮肤05", L"zhongyang_06" },
+        { L"皮肤06", L"zhongyang_07" },
+        { L"皮肤07", L"zhongyang_08" },
+        { L"皮肤08", L"zhongyang_09" },
+        { L"皮肤09", L"zhongyang_10" },
+        { L"皮肤10", L"zhongyang_11" },
+        { L"皮肤11", L"zhongyang_12" },
+        { L"皮肤10（竖排）", L"zhongyang_13" },
+        { L"默认皮肤2", L"zhongyang_14" },
+        { L"xml_test", L"zhongyang_15" },
+        { L"orbit-slate", L"ryuX_01" },
+        { L"orbit-midnight", L"ryuX_02" },
+        { L"block-black", L"ryuX_03" },
+        { L"block-night", L"ryuX_04" },
+        { L"block-day", L"ryuX_05" },
+        { L"circuit-night", L"ryuX_06" },
+        { L"circuit-day", L"ryuX_07" },
+        { L"signal", L"ryuX_08" },
+        { L"prism-night", L"ryuX_09" },
+        { L"prism-day", L"ryuX_10" },
+        { L"halo-night", L"ryuX_11" },
+        { L"halo-day", L"ryuX_12" },
+        { L"spring", L"ryuX_13" },
+        { L"firefly", L"ryuX_14" },
+        { L"ember", L"ryuX_15" },
+        { L"aero", L"ryuX_16" },
+        { L"minimal", L"ryuX_17" },
+        { L"vertical", L"ryuX_18" },
+        { L"vector", L"ryuX_19" },
+        { L"vector-alt", L"ryuX_20" },
+        { L"summit", L"ryuX_21" },
+        { L"summit-contrast", L"ryuX_22" },
+        { L"essential", L"ryuX_23" }
+    };
+    const auto it = renamed.find(skin_name);
+    if (it == renamed.end())
+        return skin_name;
+
+    // Keep a user's existing skin folder when it is still present.
+    if (CCommon::IsFolder(theApp.m_skin_path + skin_name) ||
+        !CCommon::IsFolder(theApp.m_skin_path + it->second))
+        return skin_name;
+    return it->second;
 }

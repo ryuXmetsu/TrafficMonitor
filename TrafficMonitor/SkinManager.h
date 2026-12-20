@@ -21,6 +21,7 @@ public:
 
     //去掉皮肤名称前面的斜杠
     static void SkinNameNormalize(std::wstring& skin_name);
+    static std::wstring MigrateBundledSkinName(const std::wstring& skin_name);
 
 private:
     CSkinManager()

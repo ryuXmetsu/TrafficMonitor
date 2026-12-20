@@ -1,4 +1,4 @@
-﻿#include "stdafx.h"
+#include "stdafx.h"
 #include "Test.h"
 #include "Common.h"
 #include "SkinFile.h"
@@ -33,7 +33,7 @@ static void TestGetLicense()
 static void TestSkin()
 {
     CSkinFile skin;
-    skin.Load(L"0默认皮肤");
+    skin.Load(L"zhongyang_01");
     int a = 0;
 }
 
