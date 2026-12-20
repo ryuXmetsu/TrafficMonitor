@@ -149,5 +149,5 @@ The domain `www.trafficmonitor.cn` has **no relation** to the author. TrafficMon
 
 ## Redesigned English skins
 
-TrafficMonitor 1.87.5 includes 23 new skin variants. Select one in the skin settings. See the [skin catalog](https://github.com/ryuXmetsu/TrafficMonitorSkin) for previews and original credits.
-In the current source, the original bundled skins are named zhongyang_01 through zhongyang_15 and the redesigned skins are named ryuX_01 through ryuX_23.
+TrafficMonitor 1.87.6 includes 23 redesigned skin variants. Select one in the skin settings. See the [skin catalog](https://github.com/ryuXmetsu/TrafficMonitorSkin) for previews and original credits.
+The original bundled skins are named zhongyang_01 through zhongyang_15 and the redesigned skins are named ryuX_01 through ryuX_23.
