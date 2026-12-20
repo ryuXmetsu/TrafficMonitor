@@ -15,7 +15,7 @@ English is selected by default on a fresh installation. To change languages, ope
 
 # Related Links
 
-Download the [TrafficMonitor 1.87 x64 Windows installer](https://github.com/ryuXmetsu/TrafficMonitor/releases/download/v1.87.2/TrafficMonitor-Setup-1.87.2-x64.exe) from GitHub Releases.
+Download the [TrafficMonitor 1.87 x64 Windows installer](https://github.com/ryuXmetsu/TrafficMonitor/releases/download/v1.87.5/TrafficMonitor-Setup-1.87.5-x64.exe) from GitHub Releases.
 
 Please [click here](https://github.com/ryuXmetsu/TrafficMonitor/releases/latest) to download the latest version of TrafficMonitor.
 
@@ -148,3 +148,8 @@ The domain `www.trafficmonitor.cn` has **no relation** to the author. TrafficMon
 * [Gitee page (gitee.com/zhongyang219/TrafficMonitor)](https://gitee.com/zhongyang219/TrafficMonitor)
 * [Author's Baidu Netdisk shared link](https://pan.baidu.com/s/15PMt7s-ASpyDwtS__4cUhg) Extraction code: `ou0m`
 
+
+
+## Redesigned English skins
+
+TrafficMonitor 1.87.5 includes 23 new skin variants. Select one in the skin settings. See the [skin catalog](https://github.com/ryuXmetsu/TrafficMonitorSkin) for previews and original credits.
