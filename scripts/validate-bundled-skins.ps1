@@ -4,13 +4,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
-$names = @(
-    'aero', 'block-black', 'block-day', 'block-night', 'circuit-day',
-    'circuit-night', 'ember', 'essential', 'firefly', 'halo-day',
-    'halo-night', 'minimal', 'orbit-midnight', 'orbit-slate', 'prism-day',
-    'prism-night', 'signal', 'spring', 'summit', 'summit-contrast',
-    'vector', 'vector-alt', 'vertical'
-)
+$names = @(1..23 | ForEach-Object { 'ryuX_{0:D2}' -f $_ })
 foreach ($name in $names) {
     $folder = Join-Path $SkinDirectory $name
     $config = Join-Path $folder 'skin.xml'

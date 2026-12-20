@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root><skin>
+<text_color>16056301,16056301,16056301,16056301,16056301,16056301,16056301,16056301,16056301</text_color>
+<specify_each_item_color>0</specify_each_item_color>
+<skin_author>ryuX (redesign); original: LT</skin_author>
+<font name="Segoe UI" size="9" style="0"/><display_text>
+<up>Upload: </up>
+<down>Download: </down>
+<cpu>CPU: </cpu>
+<memory>Memory: </memory>
+<gpu>GPU: </gpu>
+<hdd>Disk: </hdd>
+<cpu_temperature>CPU temp: </cpu_temperature>
+<gpu_temperature>GPU temp: </gpu_temperature>
+<hdd_temperature>Disk temp: </hdd_temperature>
+<main_board_temperature>Board temp: </main_board_temperature>
+<cpu_freq>CPU clock: </cpu_freq>
+<today_traffic>Traffic: </today_traffic>
+<time>Time: </time>
+<weather>Weather: </weather>
+<cosutom_item>Plugin: </cosutom_item>
+</display_text></skin>
+<layout text_height="30" no_label="1">
+<layout_l width="192" height="175">
+<up x="89" y="31" width="86" align="1" show="1"/>
+<down x="89" y="66" width="86" align="1" show="1"/>
+<cpu x="89" y="101" width="86" align="1" show="1"/>
+<memory x="89" y="136" width="86" align="1" show="1"/>
+</layout_l>
+<layout_s width="192" height="105">
+<up x="89" y="31" width="86" align="1" show="1"/>
+<down x="89" y="66" width="86" align="1" show="1"/>
+</layout_s>
+</layout>
+<preview width="192" height="288"><l x="0" y="0"/><s x="0" y="183"/></preview></root>
