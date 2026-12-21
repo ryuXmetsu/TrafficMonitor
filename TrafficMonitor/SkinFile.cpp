@@ -579,6 +579,8 @@ void CSkinFile::DrawInfo(CDC* pDC, bool show_more_info)
         //绘制背景
         CDrawCommonEx gdiplus_drawer;
         gdiplus_drawer.Create(CDC::FromHandle(hdcMemory));
+        // Grayscale antialiasing keeps text crisp on transparent layered windows.
+        gdiplus_drawer.GetGraphics()->SetTextRenderingHint(Gdiplus::TextRenderingHintAntiAliasGridFit);
         Gdiplus::Image* background_image{ show_more_info ? m_background_png_l : m_background_png_s };
         gdiplus_drawer.DrawImage(background_image, CPoint(0, 0), rect.Size(), CDrawCommon::StretchMode::FILL);
         

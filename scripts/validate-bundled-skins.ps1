@@ -10,6 +10,9 @@ foreach ($name in $names) {
     $config = Join-Path $folder 'skin.xml'
     if (-not (Test-Path -LiteralPath $config)) { throw "Missing $config" }
     [xml]$skin = [IO.File]::ReadAllText($config)
+    if ($skin.root.layout.no_label -ne '0' -or [int]$skin.root.skin.font.size -lt 10) {
+        throw "Expected live-rendered labels and a readable font for $name"
+    }
     foreach ($mode in 'l', 's') {
         $layout = $skin.root.layout.("layout_" + $mode)
         $width = [int]$layout.width
@@ -17,7 +20,7 @@ foreach ($name in $names) {
         $imageName = if ($mode -eq 'l') { 'background_l.png' } else { 'background.png' }
         $image = [Drawing.Image]::FromFile((Join-Path $folder $imageName))
         try {
-            if ($image.Width -ne $width -or $image.Height -ne $height) {
+            if ($image.Width -ne ($width * 3) -or $image.Height -ne ($height * 3)) {
                 throw "Background dimensions do not match $name/$mode"
             }
         } finally { $image.Dispose() }
