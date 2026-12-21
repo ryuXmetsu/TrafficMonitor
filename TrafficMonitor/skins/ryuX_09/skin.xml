@@ -3,7 +3,7 @@
 <text_color>16773883,16773883,16773883,16773883,16773883,16773883,16773883,16773883,16773883</text_color>
 <specify_each_item_color>0</specify_each_item_color>
 <skin_author>ryuX (redesign); original: yxw</skin_author>
-<font name="Segoe UI" size="9" style="0"/><display_text>
+<font name="Segoe UI" size="10" style="0"/><display_text>
 <up>Upload: </up>
 <down>Download: </down>
 <cpu>CPU: </cpu>
@@ -24,26 +24,26 @@
 <time>ra1YX2g1</time>
 <weather>NdKZEf39</weather>
 </plugin_map>
-<layout text_height="30" no_label="1">
+<layout text_height="30" no_label="0">
 <layout_l width="371" height="210">
-<up x="89" y="31" width="86" align="1" show="1"/>
-<down x="268" y="31" width="86" align="1" show="1"/>
-<cpu x="89" y="66" width="86" align="1" show="1"/>
-<memory x="268" y="66" width="86" align="1" show="1"/>
-<gpu x="89" y="101" width="86" align="1" show="1"/>
-<cpu_temperature x="268" y="101" width="86" align="1" show="1"/>
-<gpu_temperature x="89" y="136" width="86" align="1" show="1"/>
-<main_board_temperature x="268" y="136" width="86" align="1" show="1"/>
-<time x="17" y="171" width="158" align="1" show="1"/>
-<weather x="196" y="171" width="158" align="1" show="1"/>
+<up x="17" y="31" width="158" align="3" show="1"/>
+<down x="196" y="31" width="158" align="3" show="1"/>
+<cpu x="17" y="66" width="158" align="3" show="1"/>
+<memory x="196" y="66" width="158" align="3" show="1"/>
+<gpu x="17" y="101" width="158" align="3" show="1"/>
+<cpu_temperature x="196" y="101" width="158" align="3" show="1"/>
+<gpu_temperature x="17" y="136" width="158" align="3" show="1"/>
+<main_board_temperature x="196" y="136" width="158" align="3" show="1"/>
+<time x="17" y="171" width="158" align="3" show="1"/>
+<weather x="196" y="171" width="158" align="3" show="1"/>
 </layout_l>
 <layout_s width="371" height="140">
-<up x="89" y="31" width="86" align="1" show="1"/>
-<down x="268" y="31" width="86" align="1" show="1"/>
-<cpu x="89" y="66" width="86" align="1" show="1"/>
-<gpu x="268" y="66" width="86" align="1" show="1"/>
-<cpu_temperature x="89" y="101" width="86" align="1" show="1"/>
-<gpu_temperature x="268" y="101" width="86" align="1" show="1"/>
+<up x="17" y="31" width="158" align="3" show="1"/>
+<down x="196" y="31" width="158" align="3" show="1"/>
+<cpu x="17" y="66" width="158" align="3" show="1"/>
+<gpu x="196" y="66" width="158" align="3" show="1"/>
+<cpu_temperature x="17" y="101" width="158" align="3" show="1"/>
+<gpu_temperature x="196" y="101" width="158" align="3" show="1"/>
 </layout_s>
 </layout>
 <preview width="371" height="358"><l x="0" y="0"/><s x="0" y="218"/></preview></root>

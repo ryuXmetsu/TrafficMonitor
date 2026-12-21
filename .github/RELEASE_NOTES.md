@@ -1,8 +1,8 @@
-# TrafficMonitor 1.87.6
+# TrafficMonitor 1.87.7
 
-- Rename the 15 original bundled skins to zhongyang_01 through zhongyang_15.
-- Rename the 23 redesigned skins to ryuX_01 through ryuX_23.
-- Retain original creator credits and migrate saved selections when the old skin folder is absent.
-- Keep existing custom skin folders intact.
+- Rebuild all 23 ryuX skin backgrounds at 3x resolution for smoother edges on high-DPI displays.
+- Draw skin labels and values with the app font for sharper text.
+- Use grayscale antialiasing for text on transparent skin windows.
+- Keep the numbered skin names and original creator credits.
 
-Select a skin in Options > Skin. The Prism time and weather slots require the corresponding plugins.
+Select a skin in Options > Skin. Time and weather slots require the corresponding plugins.
